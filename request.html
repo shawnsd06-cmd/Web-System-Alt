@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Document | Townly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Townly<span>.</span></a>
+      <div class="request-nav">
+        <a class="back-link" href="index.html#services">← Back to services</a>
+        <button class="theme-toggle" id="themeToggle" type="button"
+          aria-label="Switch to dark mode" aria-pressed="false">
+          <span class="switch-thumb"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="request-main container">
+    <div class="request-heading">
+      <p class="eyebrow">DOCUMENT REQUEST</p>
+      <h1 id="documentTitle">Request a document</h1>
+      <p>Complete the form below. Please check your details before submitting.</p>
+    </div>
+
+    <form class="request-form" id="requestForm">
+      <div class="form-notice">
+        <strong>Project demonstration:</strong> This form is currently a front-end sample.
+        It does not send or save personal information.
+      </div>
+
+      <label for="fullName">Full name</label>
+      <input id="fullName" name="fullName" type="text" placeholder="Enter your full name" required>
+
+      <div class="form-row">
+        <div>
+          <label for="birthDate">Date of birth</label>
+          <input id="birthDate" name="birthDate" type="date" required>
+        </div>
+        <div>
+          <label for="contact">Contact number</label>
+          <input id="contact" name="contact" type="tel" placeholder="09XXXXXXXXX" required>
+        </div>
+      </div>
+
+      <label for="address">Complete address</label>
+      <textarea id="address" name="address" rows="3" placeholder="House number, street, and barangay" required></textarea>
+
+      <label for="purpose">Purpose of request</label>
+      <textarea id="purpose" name="purpose" rows="3" placeholder="Why do you need this document?" required></textarea>
+
+      <button class="button button-primary submit-button" type="submit">Submit request</button>
+      <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="logo" href="index.html">Townly<span>.</span></a>
+      <small>© 2026 Townly. All rights reserved.</small>
+    </div>
+  </footer>
+</body>
+</html>
