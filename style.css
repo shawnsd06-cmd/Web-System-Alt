@@ -1,4 +1,4 @@
-/* 1. THEME COLORS */
+/*THEME COLORS*/
 :root {
   color-scheme: light;
   --page: #f4f8fd;
@@ -27,7 +27,7 @@ html[data-theme="dark"] {
   --shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
 }
 
-/* 2. BASIC STYLES */
+/*BASIC STYLES*/
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
 body {
@@ -41,7 +41,7 @@ a { color: inherit; text-decoration: none; }
 button, input, textarea { font: inherit; }
 .container { width: min(1120px, 90%); margin-inline: auto; }
 
-/* 3. HEADER */
+/*HEADER*/
 .site-header {
   position: sticky;
   top: 0;
@@ -71,7 +71,7 @@ button, input, textarea { font: inherit; }
 .nav-actions, .request-nav { display: flex; align-items: center; gap: 18px; }
 .request-nav { gap: 20px; }
 
-/* 4. THEME SWITCH */
+/*THEME SWITCH*/
 .theme-toggle {
   width: 44px; height: 24px; border: 0; border-radius: 30px;
   background: #c9ddef; position: relative; cursor: pointer;
@@ -88,7 +88,7 @@ html[data-theme="dark"] .switch-thumb { transform: translateX(20px); }
   outline: 3px solid var(--primary); outline-offset: 3px;
 }
 
-/* 5. MOBILE MENU */
+/*MOBILE MENU*/
 .menu-toggle {
   display: none; width: 36px; height: 34px; padding: 7px;
   border: 1px solid var(--border); border-radius: 7px;
@@ -99,7 +99,7 @@ html[data-theme="dark"] .switch-thumb { transform: translateX(20px); }
   border-radius: 2px; background: var(--text);
 }
 
-/* 6. HERO */
+/*HERO*/
 .hero {
   padding: 104px 0 112px;
   background: linear-gradient(115deg, var(--soft), var(--page) 72%);
@@ -117,7 +117,7 @@ html[data-theme="dark"] .switch-thumb { transform: translateX(20px); }
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 
-/* 7. BUTTONS */
+/*BUTTONS*/
 .button {
   display: inline-flex; align-items: center; justify-content: center;
   min-height: 42px; padding: 0 18px; border-radius: 7px;
@@ -128,7 +128,7 @@ html[data-theme="dark"] .switch-thumb { transform: translateX(20px); }
 .button-secondary { color: var(--primary); border: 1px solid var(--border); background: var(--surface); }
 .button-secondary:hover { border-color: var(--primary); }
 
-/* 8. GENERAL SECTIONS */
+/*GENERAL SECTIONS*/
 .section { padding-top: 76px; padding-bottom: 76px; }
 .section-heading { text-align: center; margin: 0 auto 34px; }
 .section-heading h2, .about h2 {
@@ -136,7 +136,7 @@ html[data-theme="dark"] .switch-thumb { transform: translateX(20px); }
 }
 .section-heading > p:last-child { color: var(--muted); font-size: 13px; margin-top: 10px; }
 
-/* 9. DOCUMENT CARDS */
+/*DOCUMENT CARDS*/
 .service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .service-card {
   padding: 24px 20px; background: var(--surface); border: 1px solid var(--border);
@@ -156,7 +156,7 @@ html[data-theme="dark"] .switch-thumb { transform: translateX(20px); }
 .service-card a { color: var(--primary); font-size: 11px; font-weight: 700; }
 .service-card a span { margin-left: 3px; }
 
-/* 10. HOW IT WORKS */
+/*HOW IT WORKS*/
 .section-soft { background: var(--soft); }
 .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .step-card { padding: 22px; background: var(--surface); border: 1px solid var(--border); border-radius: 9px; }
@@ -164,14 +164,14 @@ html[data-theme="dark"] .switch-thumb { transform: translateX(20px); }
 .step-card h3 { font-size: 13px; margin-bottom: 8px; }
 .step-card p { color: var(--muted); font-size: 12px; line-height: 1.7; }
 
-/* 11. ABOUT AND FOOTER */
+/*ABOUT AND FOOTER*/
 .about { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 48px; }
 .about > p { color: var(--muted); font-size: 13px; line-height: 1.9; }
 .site-footer { border-top: 1px solid var(--border); padding: 28px 0; }
 .footer-content { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .footer-content p, .footer-content small { color: var(--muted); font-size: 11px; }
 
-/* 12. REQUEST FORM PAGE */
+/*REQUEST FORM PAGE*/
 .request-main { max-width: 680px; padding-top: 62px; padding-bottom: 80px; }
 .request-heading { margin-bottom: 26px; }
 .request-heading h1 { font-size: clamp(27px, 4vw, 36px); letter-spacing: -1px; }
@@ -197,7 +197,7 @@ html[data-theme="dark"] .switch-thumb { transform: translateX(20px); }
 .submit-button { margin-top: 10px; }
 .form-message { color: var(--primary); font-size: 12px; line-height: 1.6; }
 
-/* 13. RESPONSIVE */
+/*RESPONSIVE*/
 @media (max-width: 900px) {
   .service-grid, .steps-grid { grid-template-columns: repeat(2, 1fr); }
 }
