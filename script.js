@@ -1,52 +1,61 @@
-// TOWNLY: THEME AND PAGE INTERACTIONS
-
+const root = document.documentElement;
 const themeToggle = document.getElementById("themeToggle");
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-const savedTheme = localStorage.getItem("townly-theme") || "light";
-document.documentElement.setAttribute("data-theme", savedTheme);
-updateThemeButton(savedTheme);
-
-function updateThemeButton(theme) {
-  if (!themeToggle) return;
-
-  const isDark = theme === "dark";
-  themeToggle.setAttribute("aria-pressed", String(isDark));
-  themeToggle.setAttribute(
-    "aria-label",
-    isDark ? "Switch to light mode" : "Switch to dark mode"
-  );
+function readTheme() {
+  try {
+    return localStorage.getItem("townly-theme");
+  } catch {
+    return null;
+  }
 }
+
+function saveTheme(theme) {
+  try {
+    localStorage.setItem("townly-theme", theme);
+  } catch {
+    
+  }
+}
+
+// Theme
+function setTheme(theme) {
+  const isDark = theme === "dark";
+  root.setAttribute("data-theme", theme);
+  saveTheme(theme);
+
+  if (themeToggle) {
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+    themeToggle.setAttribute(
+      "aria-label",
+      isDark ? "Switch to light mode" : "Switch to dark mode"
+    );
+  }
+}
+
+const savedTheme = readTheme();
+setTheme(savedTheme === "dark" || savedTheme === "light" ? savedTheme : "light");
 
 if (themeToggle) {
   themeToggle.addEventListener("click", () => {
-    const currentTheme = document.documentElement.getAttribute("data-theme");
-    const newTheme = currentTheme === "dark" ? "light" : "dark";
-
-    document.documentElement.setAttribute("data-theme", newTheme);
-    localStorage.setItem("townly-theme", newTheme);
-    updateThemeButton(newTheme);
+    setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
   });
 }
 
 if (menuToggle && navLinks) {
-  menuToggle.addEventListener("click", () => {
-    const isOpen = navLinks.classList.toggle("open");
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
-    menuToggle.setAttribute(
-      "aria-label",
-      isOpen ? "Close navigation" : "Open navigation"
-    );
-  });
+  function setMenu(open) {
+    navLinks.classList.toggle("open", open);
+    menuToggle.setAttribute("aria-expanded", String(open));
+    menuToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+  }
 
-  navLinks.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      navLinks.classList.remove("open");
-      menuToggle.setAttribute("aria-expanded", "false");
-      menuToggle.setAttribute("aria-label", "Open navigation");
-    });
-  });
+  menuToggle.addEventListener("click", () =>
+    setMenu(!navLinks.classList.contains("open"))
+  );
+  navLinks.querySelectorAll("a").forEach((link) =>
+    link.addEventListener("click", () => setMenu(false))
+  );
 }
 
 const documentTitle = document.getElementById("documentTitle");
@@ -54,20 +63,20 @@ const requestForm = document.getElementById("requestForm");
 const formMessage = document.getElementById("formMessage");
 
 if (documentTitle) {
-  const params = new URLSearchParams(window.location.search);
-  const selectedDocument = params.get("document");
-
-  if (selectedDocument) {
-    documentTitle.textContent = selectedDocument;
-    document.title = `${selectedDocument} | Townly`;
+  const selected = new URLSearchParams(location.search).get("document")?.trim();
+  if (selected) {
+    documentTitle.textContent = selected;
+    document.title = `${selected} | Townly`;
   }
 }
 
-if (requestForm && formMessage) {
+if (requestForm) {
   requestForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    formMessage.textContent =
-      "Demo only: the form is working visually, but it is not connected to a database yet.";
+    if (formMessage) {
+      formMessage.textContent =
+        "Demo only: the form is working visually, but it is not connected to a database yet.";
+    }
     requestForm.reset();
   });
 }
