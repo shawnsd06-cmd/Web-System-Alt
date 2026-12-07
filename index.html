@@ -1,139 +1,186 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" data-theme="light">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Request barangay documents online with Townly.">
-  <title>Townly | Barangay Services Made Easier</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <nav class="navbar container" aria-label="Main navigation">
-      <a class="logo" href="index.html">Townly<span>.</span></a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Request barangay documents online with Townly."
+    />
+    <title>Townly | Barangay Services Made Easier</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
 
-      <button class="menu-toggle" id="menuToggle" type="button"
-        aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
-        <span></span><span></span><span></span>
-      </button>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="logo" href="index.html">Townly<span>.</span></a>
 
-      <div class="nav-links" id="navLinks">
-        <a href="#home">Home</a>
-        <a href="#services">Services</a>
-        <a href="#how-it-works">How it works</a>
-        <a href="#about">About</a>
-      </div>
-
-      <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" type="button"
-          aria-label="Switch to dark mode" aria-pressed="false">
-          <span class="switch-thumb"></span>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span><span></span><span></span>
         </button>
-      </div>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="container hero-content">
-        <p class="eyebrow">YOUR COMMUNITY, CONNECTED</p>
-        <h1>Barangay services,<br><span>made easier.</span></h1>
-        <p class="hero-description">
-          Request your barangay documents online through a simple and convenient process.
-          No need to start your request with a trip to the barangay hall.
-        </p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#services">Explore services</a>
-          <a class="button button-secondary" href="#how-it-works">How it works</a>
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#about">About</a>
         </div>
-      </div>
-    </section>
 
-    <section class="section container" id="services">
-      <div class="section-heading">
-        <p class="eyebrow">OUR SERVICES</p>
-        <h2>What document do you need?</h2>
-        <p>Choose a document to start your request.</p>
-      </div>
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+          >
+            <span class="switch-thumb"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
 
-      <div class="service-grid">
-        <article class="service-card">
-          <div class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <p class="eyebrow">YOUR COMMUNITY, CONNECTED</p>
+          <h1>Barangay services,<br /><span>made easier.</span></h1>
+          <p class="hero-description">
+            Request your barangay documents online through a simple and
+            convenient process. No need to start your request with a trip to the
+            barangay hall.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#services"
+              >Explore services</a
+            >
+            <a class="button button-secondary" href="#how-it-works"
+              >How it works</a
+            >
           </div>
-          <h3>Barangay Clearance</h3>
-          <p>For employment, applications, and other official purposes.</p>
-          <a href="request.html?document=Barangay%20Clearance">Request document <span>→</span></a>
-        </article>
+        </div>
+      </section>
 
-        <article class="service-card">
-          <div class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14l2 2 4-4"/></svg>
-          </div>
-          <h3>Certificate of Indigency</h3>
-          <p>For qualified residents who need financial or social assistance.</p>
-          <a href="request.html?document=Certificate%20of%20Indigency">Request document <span>→</span></a>
-        </article>
-
-        <article class="service-card">
-          <div class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>
-          </div>
-          <h3>Certificate of Residency</h3>
-          <p>Proof that you are a resident of the barangay.</p>
-          <a href="request.html?document=Certificate%20of%20Residency">Request document <span>→</span></a>
-        </article>
-
-        <article class="service-card">
-          <div class="service-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="m8.5 13-1 8 4.5-2.5 4.5 2.5-1-8"/></svg>
-          </div>
-          <h3>Certificate of Good Moral Character</h3>
-          <p>For school, employment, and other permitted purposes.</p>
-          <a href="request.html?document=Certificate%20of%20Good%20Moral%20Character">Request document <span>→</span></a>
-        </article>
-      </div>
-    </section>
-
-    <section class="section section-soft" id="how-it-works">
-      <div class="container">
+      <section class="section container" id="services">
         <div class="section-heading">
-          <p class="eyebrow">SIMPLE PROCESS</p>
-          <h2>How Townly works</h2>
-          <p>Follow these simple steps to submit a document request.</p>
+          <p class="eyebrow">OUR SERVICES</p>
+          <h2>What document do you need?</h2>
+          <p>Choose a document to start your request.</p>
         </div>
-        <div class="steps-grid">
-          <article class="step-card"><span>01</span><h3>Choose a document</h3><p>Select the barangay document you need.</p></article>
-          <article class="step-card"><span>02</span><h3>Fill out the form</h3><p>Provide the required personal information.</p></article>
-          <article class="step-card"><span>03</span><h3>Submit your request</h3><p>Send your application for barangay review.</p></article>
-          <article class="step-card"><span>04</span><h3>Wait for verification</h3><p>Check with the barangay for your request status.</p></article>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M7 3h7l5 5v13H7z" />
+                <path d="M14 3v5h5M10 13h6M10 17h6" />
+              </svg>
+            </div>
+            <h3>Barangay Clearance</h3>
+            <p>For employment, applications, and other official purposes.</p>
+            <a href="request.html?document=Barangay%20Clearance"
+              >Request document <span>→</span></a
+            >
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M7 3h7l5 5v13H7z" />
+                <path d="M14 3v5h5M10 14l2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Certificate of Indigency</h3>
+            <p>
+              For qualified residents who need financial or social assistance.
+            </p>
+            <a href="request.html?document=Certificate%20of%20Indigency"
+              >Request document <span>→</span></a
+            >
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M7 3h7l5 5v13H7z" />
+                <path d="M14 3v5h5M10 13h6M10 17h6" />
+              </svg>
+            </div>
+            <h3>Certificate of Residency</h3>
+            <p>Proof that you are a resident of the barangay.</p>
+            <a href="request.html?document=Certificate%20of%20Residency"
+              >Request document <span>→</span></a
+            >
+          </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="section container about" id="about">
-      <div>
-        <p class="eyebrow">ABOUT TOWNLY</p>
-        <h2>Making barangay services more accessible.</h2>
-      </div>
-      <p>
-        Townly is a community website concept that aims to make requesting barangay
-        documents more convenient. Residents can choose a document and submit their
-        information through an online request form.
-      </p>
-    </section>
-  </main>
+      <section class="section section-soft" id="how-it-works">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">SIMPLE PROCESS</p>
+            <h2>How Townly works</h2>
+            <p>Follow these simple steps to submit a document request.</p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span>01</span>
+              <h3>Choose a document</h3>
+              <p>Select the barangay document you need.</p>
+            </article>
+            <article class="step-card">
+              <span>02</span>
+              <h3>Fill out the form</h3>
+              <p>Provide the required personal information.</p>
+            </article>
+            <article class="step-card">
+              <span>03</span>
+              <h3>Submit your request</h3>
+              <p>Send your application for barangay review.</p>
+            </article>
+            <article class="step-card">
+              <span>04</span>
+              <h3>Wait for verification</h3>
+              <p>Check with the barangay for your request status.</p>
+            </article>
+          </div>
+        </div>
+      </section>
 
-  <footer class="site-footer">
-    <div class="container footer-content">
-      <a class="logo" href="#home">Townly<span>.</span></a>
-      <p>Barangay services, made easier.</p>
-      <small>© 2026 Townly. All rights reserved.</small>
-    </div>
-  </footer>
-</body>
+      <section class="section container about" id="about">
+        <div>
+          <p class="eyebrow">ABOUT TOWNLY</p>
+          <h2>Making barangay services more accessible.</h2>
+        </div>
+        <p>
+          Townly is a community website concept that aims to make requesting
+          barangay documents more convenient. Residents can choose a document
+          and submit their information through an online request form.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <a class="logo" href="#home">Townly<span>.</span></a>
+        <p>Barangay services, made easier.</p>
+        <small>© 2026 Townly. All rights reserved.</small>
+      </div>
+    </footer>
+  </body>
 </html>
